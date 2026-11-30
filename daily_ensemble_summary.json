@@ -39,7 +39,7 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 1661.400525360157,
+      "mean_final_MAE": 1661.4005253601572,
       "mean_naive_MAE": 1846.2438544739427,
       "beats_naive_horizon_count": 24,
       "checkpoint_horizons": {
@@ -51,23 +51,23 @@
           "beats_naive": false
         },
         "7": {
-          "final_MAE": 1372.0664381290724,
+          "final_MAE": 1372.0664381290712,
           "naive_MAE": 1374.557522123893,
-          "final_MAPE_%": 1.4471292330688414,
+          "final_MAPE_%": 1.4471292330688401,
           "naive_MAPE_%": 1.449364271674542,
           "beats_naive": true
         },
         "14": {
-          "final_MAE": 1625.601688031206,
+          "final_MAE": 1625.6016880312075,
           "naive_MAE": 1692.4778761061946,
-          "final_MAPE_%": 1.714120229084792,
+          "final_MAPE_%": 1.7141202290847934,
           "naive_MAPE_%": 1.7818953528122443,
           "beats_naive": true
         },
         "30": {
           "final_MAE": 2543.2250230566765,
           "naive_MAE": 3060.6194690265484,
-          "final_MAPE_%": 2.744225337638689,
+          "final_MAPE_%": 2.7442253376386887,
           "naive_MAPE_%": 3.2830010543221038,
           "beats_naive": true
         }
@@ -91,7 +91,7 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 439.71563362244655,
+      "mean_final_MAE": 439.7156336224464,
       "mean_naive_MAE": 453.4611602753196,
       "beats_naive_horizon_count": 12,
       "checkpoint_horizons": {
