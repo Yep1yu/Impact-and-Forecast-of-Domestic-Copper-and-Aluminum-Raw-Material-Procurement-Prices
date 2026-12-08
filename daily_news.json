@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:37:01+08:00",
+  "updated_at": "2026-12-08T19:45:09+08:00",
   "items": [
     {
       "source": "SMM",
@@ -11,11 +11,19 @@
     },
     {
       "source": "长江有色",
-      "title": "碳酸锂再度走弱，下游补库意愿偏弱，行情维持宽幅震荡",
-      "summary": "短期低库存、部分矿端扰动对现货底部形成支撑，但远期供给宽松预期压制反弹高度，下游采购偏谨慎，缺少持续性买盘带动，行情反弹乏力后再度回调。",
+      "title": "供需宽松大背景下，碳酸锂现涨期跌，锂电产业链多空拉扯",
+      "summary": "短期碳酸锂价格大概率维持区间震荡格局，期现之间的分歧仍会反复。现货端受加工成本支撑、阶段性补库需求影响，存在小幅修复的机会；期货盘面持续交易中长期供给放量、下游排产偏弱的预期，反弹容易承压。",
       "published": "",
-      "url": "https://www.ccmn.cn/news/ZX003/202612/7eef36a383f04381ae1c0a30dc3de574.html",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/6dec92b70a5d4cd584a8b00c58a9fc21.html",
       "image_url": ""
+    },
+    {
+      "source": "SMM",
+      "title": "General Administration of Customs: In the first 11 months, copper semis imports fell 3.5%, rare earth imports rose 2.1%, and aluminum semis exports rose 16.7%",
+      "summary": "",
+      "published": "1 hour ago",
+      "url": "https://news.metal.com/en/newscontent/5AOCTJPOA6A46DIATIMUJW67MMRQ2ZBOFJ2YRPI-general-administration-of-customs-in-the-first-11-months-copper-semis-imports-fell-35-rare-earth-imports-rose-21-and-aluminum-semis-exports-rose-167",
+      "image_url": "https://imgqn.smm.cn/usercenter/VCNvX20251217171735.jpeg"
     },
     {
       "source": "SMM",
@@ -27,19 +35,11 @@
     },
     {
       "source": "SMM",
-      "title": "1 US November nonfarm payrolls shock, gold and silver rise for two weeks, metals mixed, SHFE copper strengthens, tin weekly line closes positive [Overnight Market]",
+      "title": "Lutnick asked battery startup Pure Lithium to accept US takeover, documents and source say",
       "summary": "",
-      "published": "",
-      "url": "https://news.metal.com/en/newscontent/IVWTNZCJDKBZ46GAVVXCABSIBFTNH2VBML2NTPA-us-november-nonfarm-payrolls-shock-gold-and-silver-rise-for-two-weeks-metals-mixed-shfe-copper-strengthens-tin-weekly-line-closes-positive-overnight-market",
-      "image_url": ""
-    },
-    {
-      "source": "长江有色",
-      "title": "近端紧、远端松：伦铜偏弱运行背后，沪铜在等一场“政策定心”",
-      "summary": "12月7日，亚洲时段，伦铜电3偏弱运行，盘中下探至12161美元低点，目前价格交投于12278.50美元附近，跌108.8美元、跌幅0.88%；从分时看，早盘一路阴跌、午后跌幅有所收敛，这种“先杀情绪、后回补”的形态，说明空头并未取得决定性胜利，多头也不敢贸然发力——市场正处在一个既跌不深、也涨不动的尴尬位置。",
-      "published": "",
-      "url": "https://www.ccmn.cn/news/ZX003/202612/e04590333f9244a49ea811d20b9c4a1b.html",
-      "image_url": ""
+      "published": "27 mins ago",
+      "url": "https://news.metal.com/en/newscontent/PJHNVALQ6JBOHDQZBLFVPI7UUT6QB2ZOIBOKBRQ-lutnick-asked-battery-startup-pure-lithium-to-accept-us-takeover-documents-and-source-say",
+      "image_url": "https://imgqn.smm.cn/usercenter/ZLcBf20251217171731.jpg"
     }
   ],
   "errors": []
