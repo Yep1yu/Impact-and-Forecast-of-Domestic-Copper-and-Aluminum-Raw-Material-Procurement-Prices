@@ -1,13 +1,13 @@
 ﻿metal,forecast_month,predicted_price_cny_per_tonne,lower_bound,upper_bound,direction,predicted_change_pct,source,model_version,generated_at
-lithium_carbonate,2027-01-01,77860.62222222224,63581.43604101549,92139.80840342901,下跌,-0.08,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-02-01,73188.98488888891,54206.795257202626,92171.1745205752,下跌,-0.06,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-03-01,69895.4805688889,47693.3164426621,92097.6446951157,下跌,-0.045,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-04-01,67536.5080996889,42764.90094680398,92308.11525257381,下跌,-0.03375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-05-01,65826.99023841553,38832.53379771258,92821.44667911848,下跌,-0.0253125,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-06-01,64577.305970608104,35567.74644762459,93586.86549359163,下跌,-0.018984375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-07-01,63657.83612583128,32770.07157785695,94545.6006738056,下跌,-0.01423828125,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-08-01,62978.05249493678,30310.258648415733,95645.84634145783,下跌,-0.0106787109375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-09-01,62473.659181436684,28101.73976650101,96845.57859637235,下跌,-0.008009033203125,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-10-01,62098.39397340805,26084.842240963117,98111.94570585298,下跌,-0.00600677490234375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-11-01,61818.635667611554,24217.466872102217,99419.80446312089,平稳,-0.004505081176757813,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
-lithium_carbonate,2027-12-01,61609.7621886723,22469.318750629587,100750.205626715,平稳,-0.0033788108825683594,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-16T13:39:15.805153+00:00
+lithium_carbonate,2027-01-01,78254.49230769232,63910.02553706374,92598.9590783209,下跌,-0.08,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-02-01,73559.22276923078,54490.251684319635,92628.19385414192,下跌,-0.06,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-03-01,70249.05774461539,47945.39130990914,92552.72417932164,下跌,-0.045,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-04-01,67878.15204573462,42993.29578359762,92763.00830787163,下跌,-0.03375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-05-01,66159.98632207696,39042.118504478436,93277.85413967549,下跌,-0.0253125,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-06-01,64903.980331743776,35761.79692386263,94046.16373962493,下跌,-0.018984375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-07-01,63979.85920553594,32950.88412567091,95008.83428540097,下跌,-0.01423828125,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-08-01,63296.63678325808,30479.494590805483,96113.77897571068,下跌,-0.0106787109375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-09-01,62789.69191761482,28260.633354096582,97318.75048113306,下跌,-0.008009033203125,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-10-01,62412.528372078195,26234.332390694068,98590.72435346233,下跌,-0.00600677490234375,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-11-01,62131.35486531528,24358.283663690443,99904.42606694013,平稳,-0.004505081176757813,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
+lithium_carbonate,2027-12-01,61921.42476734764,22602.041774526224,101240.80776016906,平稳,-0.0033788108825683594,Elastic Net未明显优于零收益基准，改用近3个月加权趋势基准,lithium-specific-elasticnet-monthly-v4,2026-12-17T08:41:22.283566+00:00
