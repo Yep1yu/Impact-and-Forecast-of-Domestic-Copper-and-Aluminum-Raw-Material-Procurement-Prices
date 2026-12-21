@@ -91,7 +91,7 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 508.6893332313985,
+      "mean_final_MAE": 508.68933323139856,
       "mean_naive_MAE": 524.3264503441494,
       "beats_naive_horizon_count": 12,
       "checkpoint_horizons": {
