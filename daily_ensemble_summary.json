@@ -26,11 +26,11 @@
     {
       "series": "1#铜",
       "sample_start": "2021-07-01",
-      "sample_end": "2026-12-21",
-      "sample_rows": 1328,
+      "sample_end": "2026-12-22",
+      "sample_rows": 1329,
       "validation_origin_count": 120,
-      "validation_start_origin": "2026-05-15",
-      "validation_end_origin": "2026-11-09",
+      "validation_start_origin": "2026-05-18",
+      "validation_end_origin": "2026-11-10",
       "arima_spec": {
         "order": [
           0,
@@ -39,50 +39,50 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 2326.752704031465,
-      "mean_naive_MAE": 2326.752704031465,
-      "beats_naive_horizon_count": 0,
+      "mean_final_MAE": 2379.603486841005,
+      "mean_naive_MAE": 2388.5496558505406,
+      "beats_naive_horizon_count": 5,
       "checkpoint_horizons": {
         "1": {
-          "final_MAE": 596.6814159292038,
-          "naive_MAE": 596.6814159292038,
-          "final_MAPE_%": 0.6283131663774832,
-          "naive_MAPE_%": 0.6283131663774832,
+          "final_MAE": 596.8289085545725,
+          "naive_MAE": 596.8289085545725,
+          "final_MAPE_%": 0.6280843590099433,
+          "naive_MAPE_%": 0.6280843590099433,
           "beats_naive": false
         },
         "7": {
-          "final_MAE": 1238.7168141592917,
-          "naive_MAE": 1238.7168141592917,
-          "final_MAPE_%": 1.3020813653420316,
-          "naive_MAPE_%": 1.3020813653420316,
+          "final_MAE": 1258.554572271386,
+          "naive_MAE": 1258.554572271386,
+          "final_MAPE_%": 1.3231027907033444,
+          "naive_MAPE_%": 1.3231027907033444,
           "beats_naive": false
         },
         "14": {
-          "final_MAE": 2116.592920353982,
-          "naive_MAE": 2116.592920353982,
-          "final_MAPE_%": 2.2840018454226487,
-          "naive_MAPE_%": 2.2840018454226487,
+          "final_MAE": 2210.1032448377578,
+          "naive_MAE": 2210.1032448377578,
+          "final_MAPE_%": 2.3934480608554614,
+          "naive_MAPE_%": 2.3934480608554614,
           "beats_naive": false
         },
         "30": {
-          "final_MAE": 4133.7020648967555,
-          "naive_MAE": 4133.7020648967555,
-          "final_MAPE_%": 4.554493942793263,
-          "naive_MAPE_%": 4.554493942793263,
+          "final_MAE": 4199.33628318584,
+          "naive_MAE": 4199.33628318584,
+          "final_MAPE_%": 4.6318379246253345,
+          "naive_MAPE_%": 4.6318379246253345,
           "beats_naive": false
         }
       },
-      "forecast_start": "2026-12-22",
-      "forecast_end": "2027-02-01"
+      "forecast_start": "2026-12-23",
+      "forecast_end": "2027-02-02"
     },
     {
       "series": "A00铝",
       "sample_start": "2021-07-01",
-      "sample_end": "2026-12-21",
-      "sample_rows": 1328,
+      "sample_end": "2026-12-22",
+      "sample_rows": 1329,
       "validation_origin_count": 120,
-      "validation_start_origin": "2026-05-15",
-      "validation_end_origin": "2026-11-09",
+      "validation_start_origin": "2026-05-18",
+      "validation_end_origin": "2026-11-10",
       "arima_spec": {
         "order": [
           0,
@@ -91,50 +91,50 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 508.68933323139856,
-      "mean_naive_MAE": 524.3264503441494,
-      "beats_naive_horizon_count": 12,
+      "mean_final_MAE": 512.6463548552997,
+      "mean_naive_MAE": 532.2984267453294,
+      "beats_naive_horizon_count": 13,
       "checkpoint_horizons": {
         "1": {
-          "final_MAE": 113.71681415929197,
-          "naive_MAE": 113.71681415929197,
-          "final_MAPE_%": 0.5430292172927328,
-          "naive_MAPE_%": 0.5430292172927328,
+          "final_MAE": 115.78171091445422,
+          "naive_MAE": 115.78171091445422,
+          "final_MAPE_%": 0.5539773454731218,
+          "naive_MAPE_%": 0.5539773454731218,
           "beats_naive": false
         },
         "7": {
-          "final_MAE": 325.8849557522124,
-          "naive_MAE": 325.8849557522124,
-          "final_MAPE_%": 1.5677805318412965,
-          "naive_MAPE_%": 1.5677805318412965,
+          "final_MAE": 331.1946902654867,
+          "naive_MAE": 331.1946902654867,
+          "final_MAPE_%": 1.5955213210716899,
+          "naive_MAPE_%": 1.5955213210716899,
           "beats_naive": false
         },
         "14": {
-          "final_MAE": 477.8023598820056,
-          "naive_MAE": 477.8023598820056,
-          "final_MAPE_%": 2.313192544173224,
-          "naive_MAPE_%": 2.313192544173224,
+          "final_MAE": 479.57227138643043,
+          "naive_MAE": 479.57227138643043,
+          "final_MAPE_%": 2.322247577954563,
+          "naive_MAPE_%": 2.322247577954563,
           "beats_naive": false
         },
         "30": {
-          "final_MAE": 860.1025949169707,
-          "naive_MAE": 919.985250737463,
-          "final_MAPE_%": 4.327524645908785,
-          "naive_MAPE_%": 4.635080478624958,
+          "final_MAE": 868.2621908800793,
+          "naive_MAE": 935.6194690265487,
+          "final_MAPE_%": 4.4016115017080955,
+          "naive_MAPE_%": 4.732998280729445,
           "beats_naive": true
         }
       },
-      "forecast_start": "2026-12-22",
-      "forecast_end": "2027-02-01"
+      "forecast_start": "2026-12-23",
+      "forecast_end": "2027-02-02"
     },
     {
       "series": "1#白银",
       "sample_start": "2021-07-01",
-      "sample_end": "2026-12-21",
-      "sample_rows": 1328,
+      "sample_end": "2026-12-22",
+      "sample_rows": 1329,
       "validation_origin_count": 120,
-      "validation_start_origin": "2026-05-15",
-      "validation_end_origin": "2026-11-09",
+      "validation_start_origin": "2026-05-18",
+      "validation_end_origin": "2026-11-10",
       "arima_spec": {
         "order": [
           0,
@@ -143,102 +143,102 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 1335.8685014829175,
-      "mean_naive_MAE": 1346.7109144542774,
-      "beats_naive_horizon_count": 4,
+      "mean_final_MAE": 1324.6822031045656,
+      "mean_naive_MAE": 1341.392576204523,
+      "beats_naive_horizon_count": 5,
       "checkpoint_horizons": {
         "1": {
-          "final_MAE": 308.1120943952803,
-          "naive_MAE": 308.1120943952803,
-          "final_MAPE_%": 2.285140699079781,
-          "naive_MAPE_%": 2.285140699079781,
+          "final_MAE": 298.89380530973455,
+          "naive_MAE": 298.89380530973455,
+          "final_MAPE_%": 2.233344028813573,
+          "naive_MAPE_%": 2.233344028813573,
           "beats_naive": false
         },
         "7": {
-          "final_MAE": 790.4867256637168,
-          "naive_MAE": 790.4867256637168,
-          "final_MAPE_%": 6.119235699669587,
-          "naive_MAPE_%": 6.119235699669587,
+          "final_MAE": 795.3908554572273,
+          "naive_MAE": 795.3908554572273,
+          "final_MAPE_%": 6.210592924859784,
+          "naive_MAPE_%": 6.210592924859784,
           "beats_naive": false
         },
         "14": {
-          "final_MAE": 1249.03404954899,
-          "naive_MAE": 1272.197640117994,
-          "final_MAPE_%": 10.091914661630778,
-          "naive_MAPE_%": 10.336627649515068,
+          "final_MAE": 1174.942215809563,
+          "naive_MAE": 1273.0825958702067,
+          "final_MAPE_%": 9.40076718718847,
+          "naive_MAPE_%": 10.415086822361955,
           "beats_naive": true
         },
         "30": {
-          "final_MAE": 2234.9557522123896,
-          "naive_MAE": 2234.9557522123896,
-          "final_MAPE_%": 19.58332046614297,
-          "naive_MAPE_%": 19.58332046614297,
+          "final_MAE": 2212.7949852507377,
+          "naive_MAE": 2212.7949852507377,
+          "final_MAPE_%": 19.470064132991887,
+          "naive_MAPE_%": 19.470064132991887,
           "beats_naive": false
         }
       },
-      "forecast_start": "2026-12-22",
-      "forecast_end": "2027-02-01"
+      "forecast_start": "2026-12-23",
+      "forecast_end": "2027-02-02"
     },
     {
       "series": "铝合金ADC12",
       "sample_start": "2021-07-01",
-      "sample_end": "2026-12-21",
-      "sample_rows": 1328,
+      "sample_end": "2026-12-22",
+      "sample_rows": 1329,
       "validation_origin_count": 120,
-      "validation_start_origin": "2026-05-15",
-      "validation_end_origin": "2026-11-09",
+      "validation_start_origin": "2026-05-18",
+      "validation_end_origin": "2026-11-10",
       "arima_spec": {
         "order": [
           1,
           1,
-          0
+          1
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 214.52890864171226,
-      "mean_naive_MAE": 257.07964601769925,
-      "beats_naive_horizon_count": 26,
+      "mean_final_MAE": 240.7893041911287,
+      "mean_naive_MAE": 265.2654867256639,
+      "beats_naive_horizon_count": 25,
       "checkpoint_horizons": {
         "1": {
-          "final_MAE": 53.0973451327434,
-          "naive_MAE": 53.0973451327434,
-          "final_MAPE_%": 0.2503190020236363,
-          "naive_MAPE_%": 0.2503190020236363,
+          "final_MAE": 54.57227138643072,
+          "naive_MAE": 54.57227138643072,
+          "final_MAPE_%": 0.2572020971420255,
+          "naive_MAPE_%": 0.2572020971420255,
           "beats_naive": false
         },
         "7": {
-          "final_MAE": 167.74411118376534,
-          "naive_MAE": 199.8525073746311,
-          "final_MAPE_%": 0.7899030495674456,
-          "naive_MAPE_%": 0.94100174687411,
-          "beats_naive": true
+          "final_MAE": 203.53982300884942,
+          "naive_MAE": 203.53982300884942,
+          "final_MAPE_%": 0.9586420882612962,
+          "naive_MAPE_%": 0.9586420882612962,
+          "beats_naive": false
         },
         "14": {
-          "final_MAE": 174.93489229605768,
-          "naive_MAE": 229.3510324483777,
-          "final_MAPE_%": 0.8256214317564524,
-          "naive_MAPE_%": 1.0816036204781796,
+          "final_MAE": 193.7313037079504,
+          "naive_MAE": 234.5132743362833,
+          "final_MAPE_%": 0.9167760579861866,
+          "naive_MAPE_%": 1.1065774745659578,
           "beats_naive": true
         },
         "30": {
-          "final_MAE": 404.1834543845367,
-          "naive_MAE": 455.7522123893806,
-          "final_MAPE_%": 1.990115299779668,
-          "naive_MAPE_%": 2.2344558647600175,
+          "final_MAE": 444.7471390887589,
+          "naive_MAE": 475.6637168141594,
+          "final_MAPE_%": 2.193066805958272,
+          "naive_MAPE_%": 2.3391070275507153,
           "beats_naive": true
         }
       },
-      "forecast_start": "2026-12-22",
-      "forecast_end": "2027-02-01"
+      "forecast_start": "2026-12-23",
+      "forecast_end": "2027-02-02"
     },
     {
       "series": "铸造铝合金锭(ZLD104)",
       "sample_start": "2022-04-01",
-      "sample_end": "2026-12-21",
-      "sample_rows": 1145,
+      "sample_end": "2026-12-22",
+      "sample_rows": 1146,
       "validation_origin_count": 120,
-      "validation_start_origin": "2026-05-15",
-      "validation_end_origin": "2026-11-09",
+      "validation_start_origin": "2026-05-18",
+      "validation_end_origin": "2026-11-10",
       "arima_spec": {
         "order": [
           1,
@@ -247,41 +247,41 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 463.90117994100285,
-      "mean_naive_MAE": 463.90117994100285,
-      "beats_naive_horizon_count": 0,
+      "mean_final_MAE": 465.6153683625532,
+      "mean_naive_MAE": 471.6076696165191,
+      "beats_naive_horizon_count": 5,
       "checkpoint_horizons": {
         "1": {
-          "final_MAE": 89.23303834808249,
-          "naive_MAE": 89.23303834808249,
-          "final_MAPE_%": 0.4200214843785746,
-          "naive_MAPE_%": 0.4200214843785746,
+          "final_MAE": 91.44542772861347,
+          "naive_MAE": 91.44542772861347,
+          "final_MAPE_%": 0.43142060438425217,
+          "naive_MAPE_%": 0.43142060438425217,
           "beats_naive": false
         },
         "7": {
-          "final_MAE": 293.87905604719725,
-          "naive_MAE": 293.87905604719725,
-          "final_MAPE_%": 1.3931992649474882,
-          "naive_MAPE_%": 1.3931992649474882,
+          "final_MAE": 299.4100294985247,
+          "naive_MAE": 299.4100294985247,
+          "final_MAPE_%": 1.4210023520950925,
+          "naive_MAPE_%": 1.4210023520950925,
           "beats_naive": false
         },
         "14": {
-          "final_MAE": 411.8731563421827,
-          "naive_MAE": 411.8731563421827,
-          "final_MAPE_%": 1.966382808490691,
-          "naive_MAPE_%": 1.966382808490691,
+          "final_MAE": 414.08554572271373,
+          "naive_MAE": 414.08554572271373,
+          "final_MAPE_%": 1.9775398575171985,
+          "naive_MAPE_%": 1.9775398575171985,
           "beats_naive": false
         },
         "30": {
-          "final_MAE": 813.0530973451329,
-          "naive_MAE": 813.0530973451329,
-          "final_MAPE_%": 4.024724487930542,
-          "naive_MAPE_%": 4.024724487930542,
+          "final_MAE": 827.802359882006,
+          "naive_MAE": 827.802359882006,
+          "final_MAPE_%": 4.113232113202874,
+          "naive_MAPE_%": 4.113232113202874,
           "beats_naive": false
         }
       },
-      "forecast_start": "2026-12-22",
-      "forecast_end": "2027-02-01"
+      "forecast_start": "2026-12-23",
+      "forecast_end": "2027-02-02"
     }
   ]
 }
