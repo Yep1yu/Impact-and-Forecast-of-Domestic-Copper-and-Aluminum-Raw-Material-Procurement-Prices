@@ -151,8 +151,8 @@
     },
     {
       "series": "A00铝",
-      "mean_hybrid_MAE": 466.84272997002074,
-      "mean_selected_MAE": 465.6173499827143,
+      "mean_hybrid_MAE": 466.84272997002086,
+      "mean_selected_MAE": 465.6173499827144,
       "mean_ensemble_MAE": 529.7293493176707,
       "beats_ensemble_horizon_count": 26,
       "selected_beats_ensemble_horizon_count": 26,
@@ -172,12 +172,12 @@
           "selected_beats_naive": false
         },
         "7": {
-          "hybrid_MAE": 315.3198762989094,
-          "selected_MAE": 315.3198762989094,
+          "hybrid_MAE": 315.31987629890943,
+          "selected_MAE": 315.31987629890943,
           "ensemble_MAE": 334.7345132743363,
           "naive_MAE": 334.7345132743363,
-          "hybrid_MAPE_%": 1.5139942602822642,
-          "selected_MAPE_%": 1.5139942602822642,
+          "hybrid_MAPE_%": 1.5139942602822645,
+          "selected_MAPE_%": 1.5139942602822645,
           "beats_ensemble": true,
           "selected_beats_ensemble": true,
           "beats_naive": true,
@@ -196,12 +196,12 @@
           "selected_beats_naive": true
         },
         "30": {
-          "hybrid_MAE": 771.6541821616299,
-          "selected_MAE": 771.6541821616299,
-          "ensemble_MAE": 905.1124068318634,
+          "hybrid_MAE": 771.6541821616295,
+          "selected_MAE": 771.6541821616295,
+          "ensemble_MAE": 905.1124068318624,
           "naive_MAE": 963.2743362831858,
-          "hybrid_MAPE_%": 3.8867573561738666,
-          "selected_MAPE_%": 3.8867573561738666,
+          "hybrid_MAPE_%": 3.8867573561738635,
+          "selected_MAPE_%": 3.8867573561738635,
           "beats_ensemble": true,
           "selected_beats_ensemble": true,
           "beats_naive": true,
@@ -211,7 +211,7 @@
     },
     {
       "series": "铝合金ADC12",
-      "mean_hybrid_MAE": 686.5232463012084,
+      "mean_hybrid_MAE": 686.5232463012085,
       "mean_selected_MAE": 245.43419184770886,
       "mean_ensemble_MAE": 245.43419184770886,
       "beats_ensemble_horizon_count": 0,
@@ -232,12 +232,12 @@
           "selected_beats_naive": false
         },
         "7": {
-          "hybrid_MAE": 381.83696667313467,
-          "selected_MAE": 168.83372480632943,
-          "ensemble_MAE": 168.83372480632943,
+          "hybrid_MAE": 381.8369666731348,
+          "selected_MAE": 168.83372480632937,
+          "ensemble_MAE": 168.83372480632937,
           "naive_MAE": 204.27728613569306,
-          "hybrid_MAPE_%": 1.7875597647904136,
-          "selected_MAPE_%": 0.7961894791039491,
+          "hybrid_MAPE_%": 1.787559764790414,
+          "selected_MAPE_%": 0.7961894791039488,
           "beats_ensemble": false,
           "selected_beats_ensemble": false,
           "beats_naive": false,
@@ -272,8 +272,8 @@
     {
       "series": "铸造铝合金锭(ZLD104)",
       "mean_hybrid_MAE": 533.7776770124713,
-      "mean_selected_MAE": 483.87727762537435,
-      "mean_ensemble_MAE": 483.87727762537435,
+      "mean_selected_MAE": 483.8772776253744,
+      "mean_ensemble_MAE": 483.8772776253744,
       "beats_ensemble_horizon_count": 0,
       "selected_beats_ensemble_horizon_count": 0,
       "beats_naive_horizon_count": 0,
@@ -304,7 +304,7 @@
           "selected_beats_naive": false
         },
         "14": {
-          "hybrid_MAE": 477.0942320238835,
+          "hybrid_MAE": 477.09423202388354,
           "selected_MAE": 414.45427728613566,
           "ensemble_MAE": 414.45427728613566,
           "naive_MAE": 414.45427728613566,
@@ -316,11 +316,11 @@
           "selected_beats_naive": false
         },
         "30": {
-          "hybrid_MAE": 944.9740587825963,
+          "hybrid_MAE": 944.9740587825962,
           "selected_MAE": 853.2448377581123,
           "ensemble_MAE": 853.2448377581123,
           "naive_MAE": 853.2448377581123,
-          "hybrid_MAPE_%": 4.539931206443633,
+          "hybrid_MAPE_%": 4.539931206443632,
           "selected_MAPE_%": 4.273906356637895,
           "beats_ensemble": false,
           "selected_beats_ensemble": false,
