@@ -91,7 +91,7 @@
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 545.1232061670443,
+      "mean_final_MAE": 545.1232061670441,
       "mean_naive_MAE": 563.2767944936085,
       "beats_naive_horizon_count": 14,
       "checkpoint_horizons": {
@@ -117,9 +117,9 @@
           "beats_naive": false
         },
         "30": {
-          "final_MAE": 947.0951878793468,
+          "final_MAE": 947.0951878793458,
           "naive_MAE": 1004.4985250737462,
-          "final_MAPE_%": 4.893732287959169,
+          "final_MAPE_%": 4.893732287959163,
           "naive_MAPE_%": 5.194040642998015,
           "beats_naive": true
         }
@@ -189,15 +189,15 @@
       "validation_end_origin": "2026-11-16",
       "arima_spec": {
         "order": [
-          2,
           1,
-          1
+          1,
+          0
         ],
         "trend": "n"
       },
-      "mean_final_MAE": 290.85116921385725,
+      "mean_final_MAE": 276.01110074573296,
       "mean_naive_MAE": 297.6892822025567,
-      "beats_naive_horizon_count": 8,
+      "beats_naive_horizon_count": 26,
       "checkpoint_horizons": {
         "1": {
           "final_MAE": 56.78466076696171,
@@ -207,23 +207,23 @@
           "beats_naive": false
         },
         "7": {
-          "final_MAE": 210.914454277286,
+          "final_MAE": 181.95191484636197,
           "naive_MAE": 210.914454277286,
-          "final_MAPE_%": 0.994365372117473,
+          "final_MAPE_%": 0.8573474794119832,
           "naive_MAPE_%": 0.994365372117473,
-          "beats_naive": false
+          "beats_naive": true
         },
         "14": {
-          "final_MAE": 250.73746312684378,
+          "final_MAE": 223.82265561338312,
           "naive_MAE": 250.73746312684378,
-          "final_MAPE_%": 1.1854584774257584,
+          "final_MAPE_%": 1.059130359534755,
           "naive_MAPE_%": 1.1854584774257584,
-          "beats_naive": false
+          "beats_naive": true
         },
         "30": {
-          "final_MAE": 539.8026777286407,
+          "final_MAE": 541.0333477011118,
           "naive_MAE": 569.321533923304,
-          "final_MAPE_%": 2.7167404408112406,
+          "final_MAPE_%": 2.7210087178708027,
           "naive_MAPE_%": 2.8508309249790442,
           "beats_naive": true
         }
